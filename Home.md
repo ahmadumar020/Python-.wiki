@@ -13,6 +13,5 @@
 [General Discussion](https://github.com/ahmadumar020/Python-/wiki/General-discussion)
 
 ## Introduction
-***
 I, Ahmad Umar, was approached by a previous client, who comes to an urge for a new social media app. For the client, I have worked on developing a prototype for a digital social media app, that has a peer-to-peer connection as opposed to a centralised service. This is mainly due to them wanting to not pass on sensitive messages a centralised server. A prototype has been produced for the client to test before any further development takes place.
 
