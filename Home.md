@@ -1,6 +1,6 @@
-##Welcome to the Compsys 302 Python Project Home page!
+## Welcome to the Compsys 302 Python Project Home page!
 
-###Table of Contents:
+### Table of Contents:
 
 [System Features](https://github.com/ahmadumar020/Python-/wiki/System-features)
 
@@ -12,7 +12,7 @@
 
 [General Discussion](https://github.com/ahmadumar020/Python-/wiki/General-discussion)
 
-##Introduction
+## Introduction
 ***
 
 
